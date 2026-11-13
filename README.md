@@ -23,3 +23,4 @@ For micrograd's graph visualizations you also need the Graphviz binary:
 
 - [PyTorch internals (ezyang)](https://blog.ezyang.com/2019/05/pytorch-internals/): how tensors, storage and strides work
 - Bengio et al. 2003, "A Neural Probabilistic Language Model" (the MLP in makemore)
+- https://karpathy.github.io/2019/04/25/recipe/
